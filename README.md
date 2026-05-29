@@ -24,6 +24,9 @@ bin/ - скомпилированные бинарные файлы
 cd "Перейдите директория проекта где расположен файл platformio.ini, например"
 cd /home/user/SmartMobilBLDC
 
+export PATH="$HOME/.platformio/penv/bin:$PATH"
+
+
 # Загрузка через USB и сразу Мониторинг последовательного порта
 pio run --target upload && pio device monitor
 
